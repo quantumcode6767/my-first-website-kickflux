@@ -1,0 +1,62 @@
+body {
+  background: linear-gradient(90deg, #020024 0%, #090979 35%, #00d4ff 100%);
+  font-family: Arial, sans-serif;
+}
+
+/* Navigation */
+#nav1 {
+  background-color: white;
+  border-radius: 20px;
+  height: 30px;
+  width: 385px;
+  padding: 5px;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.section {
+  height: 220px;
+  width: 700px;
+  background: radial-gradient(circle, white 0%, #94bbe9 100%);
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+/* Product Card */
+.Product {
+  height: 199px;
+  width: 200px;
+  background: linear-gradient(90deg, #020024 0%, #090979 100%);
+  border-radius: 20px;
+  padding: 5px;
+}
+
+.image {
+  height: 150px;
+  width: 185px;
+  border-radius: 10px;
+  margin-top: 8px;
+  border: 2px solid white;
+}
+
+h3 {
+  color: gold;
+  margin-top: -5px;
+}
+
+/* Contact Section */
+.Contact-us {
+  height: 220px;
+  width: 700px;
+  background: radial-gradient(circle, white 0%, #94bbe9 100%);
+  border-radius: 7px;
+}
+
+.hover:hover {
+  color: red;
+}
